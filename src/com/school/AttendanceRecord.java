@@ -1,6 +1,6 @@
 package com.school;
 
-public class AttendanceRecord {
+public class AttendanceRecord implements Storable {
     private int studentId;
     private int courseId;
     private String status;
@@ -13,6 +13,7 @@ public class AttendanceRecord {
             this.status = status;
         } else {
             this.status = "Invalid";
+            System.out.println("[Warning] Attendance status '" + status + "' is invalid for studentId=" + studentId + ", courseId=C" + courseId + ". Marked as 'Invalid'.");
         }
     }
 
@@ -30,5 +31,10 @@ public class AttendanceRecord {
 
     public void displayRecord() {
         System.out.println("Student ID: " + studentId + ", Course ID: C" + courseId + ", Status: " + status);
+    }
+
+    @Override
+    public String toDataString() {
+        return this.studentId + "," + this.courseId + "," + this.status;
     }
 }
