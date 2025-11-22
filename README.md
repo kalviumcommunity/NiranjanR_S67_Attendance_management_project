@@ -1,4 +1,4 @@
-# MayurKSetty_S68_AttandanceManagementProject
+# Niranjan_S67_AttandanceManagementProject
 
 ## Overview
 
